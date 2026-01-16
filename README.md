@@ -1,5 +1,11 @@
 # mylar3-sanity
 
+## Agent and Logs
+
+- Agent profile: `AGENTS.md`
+- Logs (local-only): `CONVERSATION.md`, `BOOKMARKS.md`, `Action-Log.md` (when present)
+
+
 SQLite + filesystem sanity checker for Mylar3 (depends on comicbook-core).
 
 ## Quickstart
